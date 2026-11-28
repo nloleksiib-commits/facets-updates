@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "game": "FacetsOfTheAtlas",
+ "version": "9.001",
+ "channel": "direct",
+ "released": "2026-11-28T13:46:39Z",
+ "notes": "A pretend game for tools\\site_test.ps1",
+ "files": [
+  {"path": "assets/changes.txt", "size": 28, "sha256": "9050f1492c45f61fc6024422ed2e931d08bc35abef5886262b6cfa24e7812678"},
+  {"path": "assets/data/update.json", "size": 71, "sha256": "4eeedbe579d4f4ab83e275e5eda624fc3116bde2cda3ddedc43aac1325728537"},
+  {"path": "assets/only in the first.txt", "size": 22, "sha256": "f846b44e06cdf1f2b33e563100a7021d61c26a96b0462abbe9b02ddeafb97062"},
+  {"path": "assets/windows lines.txt", "size": 10, "sha256": "6f4792b265fe72790b344fd3ef5294701d9d087bed9fce815c0f4bbad6d2ed87"},
+  {"path": "FacetsOfTheAtlas.exe", "size": 256, "sha256": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880"}
+ ]
+}
